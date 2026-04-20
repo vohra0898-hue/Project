@@ -1,0 +1,65 @@
+﻿"Gross domestic product, expenditure-based, provincial and territorial, annual (x 1,000,000)"
+"Frequency: Annual"
+"Table: 36-10-0222-01 (formerly CANSIM 384-0038)"
+"Release date: 2025-11-06"
+"Geography: Canada, Province or territory"
+""
+""
+
+"Geography","Canada 1",,,,,,,,,
+"Prices","Chained (2017) dollars",,,,,,,,,
+"Estimates","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024"
+,"Dollars",,,,,,,,,
+"Final consumption expenditure","1,598,750","1,631,005","1,684,247","1,730,965","1,756,074","1,681,709","1,777,817","1,878,219","1,921,459","1,971,724"
+"Household final consumption expenditure","1,143,176","1,165,235","1,209,153","1,241,089","1,260,212","1,179,085","1,248,805","1,333,269","1,362,239","1,391,582"
+"Goods","500,649","510,226","532,147","546,223","550,894","539,653","569,226","583,675","588,109","595,761"
+"Durable goods","144,852","150,164","161,027","165,534","165,793","153,404","168,287","171,261","176,775","181,885"
+"Semi-durable goods","80,397","81,555","84,988","87,931","89,630","82,283","93,593","102,266","103,595","105,082"
+"Non-durable goods","275,354","278,513","286,132","292,760","295,468","303,441","307,238","310,574","308,487","309,800"
+"Services","642,548","655,025","677,006","694,858","709,300","639,966","680,580","751,498","776,548","798,486"
+"Non-profit institutions serving households' final consumption expenditure","29,166","31,791","31,910","32,758","33,803","33,932","34,018","36,090","38,126","39,008"
+"General governments final consumption expenditure","426,425","434,005","443,184","457,122","462,057","467,908","494,221","508,344","520,621","540,593"
+"Gross fixed capital formation","493,068","470,125","485,847","497,330","501,192","482,321","524,821","524,845","519,579","523,113"
+"Business gross fixed capital formation","411,918","389,849","400,453","409,754","416,472","395,546","436,852","436,791","426,604","424,535"
+"Residential structures","155,641","161,755","165,542","163,508","162,212","166,859","190,252","173,021","156,591","156,261"
+"Non-residential structures, machinery and equipment","218,001","191,287","194,974","201,358","207,736","182,117","194,396","209,450","216,045","212,969"
+"Non-residential structures","138,128","121,825","120,295","121,236","124,703","111,494","115,035","125,700","132,388","130,178"
+"Machinery and equipment","79,928","69,498","74,679","80,190","83,086","70,598","79,222","83,426","83,088","82,236"
+"Intellectual property products","37,325","36,677","39,937","44,945","46,592","46,403","52,770","58,479","60,621","61,964"
+"Non-profit institutions serving households' gross fixed capital formation","3,072","2,259","2,320","2,318","2,076","2,240","2,434","2,679","3,105","3,602"
+"General governments gross fixed capital formation","78,130","78,017","83,074","85,264","82,670","84,519","85,258","85,084","89,987","95,476"
+"Investment in inventories","2,099","1,289","18,284","21,697","17,593","-10,203","10,181","40,012","10,912","6,536"
+"Of which: business investment in inventories","2,101","1,195","18,681","21,627","17,584","-10,222","9,994","40,371","10,840","6,397"
+"Non-farm","1,249","560","17,243","21,011","16,316","-9,208","17,080","35,124","12,763","6,782"
+"Farm","766","574","1,438","664","1,291","-983","-6,176","5,019","-1,124","-166"
+"Exports of goods and services","..","..","..","..","..","..","..","..","..",".."
+"Exports to other countries","653,469","663,436","673,326","697,392","713,338","649,274","670,773","701,292","745,104","752,075"
+"Exports of goods to other countries","..","..","..","..","..","..","..","..","..",".."
+"Exports of services to other countries","..","..","..","..","..","..","..","..","..",".."
+"Exports to other provinces","..","..","..","..","..","..","..","..","..",".."
+"Exports of goods to other provinces","..","..","..","..","..","..","..","..","..",".."
+"Exports of services to other provinces","..","..","..","..","..","..","..","..","..",".."
+"Less: imports of goods and services","..","..","..","..","..","..","..","..","..",".."
+"Imports from other countries","687,031","687,389","720,254","745,447","744,641","674,517","730,893","786,056","795,688","801,302"
+"Imports of goods from other countries","..","..","..","..","..","..","..","..","..",".."
+"Imports of services from other countries","..","..","..","..","..","..","..","..","..",".."
+"Imports from other provinces","..","..","..","..","..","..","..","..","..",".."
+"Imports of goods from other provinces","..","..","..","..","..","..","..","..","..",".."
+"Imports of services from other provinces","..","..","..","..","..","..","..","..","..",".."
+"Statistical discrepancy","-893","1,354","-812","79","134","204","349","-42","-153","-491"
+"Gross domestic product at market prices","2,056,255","2,077,610","2,140,641","2,199,358","2,241,331","2,128,408","2,255,059","2,360,944","2,407,055","2,456,310"
+"Final domestic demand","2,091,469","2,101,103","2,170,094","2,228,262","2,257,230","2,164,051","2,302,441","2,400,841","2,437,331","2,490,145"
+
+Symbol legend:
+.., not available for a specific reference period
+
+
+
+
+Footnotes:
+1,"Canada totals in the provincial and territorial gross domestic product by income and by expenditure accounts (PTEA) do not correspond to the national gross domestic product by income and by expenditure accounts (IEA) estimates at certain times of the year. The two accounts are brought back in line when annual revisions are incorporated."
+
+
+
+"How to cite: Statistics Canada. Table 36-10-0222-01  Gross domestic product, expenditure-based, provincial and territorial, annual (x 1,000,000)"
+https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610022201
