@@ -25,7 +25,7 @@ Project/
 |   |-- urls.py
 |   |-- views.py
 |-- data/
-|   |-- tuffail.csv
+|   |-- project.csv
 |-- gpd_dashboard/
 |   |-- settings.py
 |   |-- urls.py
@@ -39,7 +39,7 @@ Project/
 
 ## Features
 
-- Reads industry GDP data from `data/tuffail.csv`
+- Reads industry GDP data from `data/project.csv`
 - Displays available industries in two dropdown lists
 - Compares two different industries
 - Shows the yearly difference between them

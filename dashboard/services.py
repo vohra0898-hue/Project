@@ -3,7 +3,7 @@ import csv
 import pandas as pd
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-FILE_PATH = BASE_DIR / "data" / "tuffail.csv"
+FILE_PATH = BASE_DIR / "data" / "project.csv"
 
 
 def load_data():
